@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEC 02 · Danube at Vienna</title>
+<style>
+:root{--ink:#e6fbff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(circle at 50% 30%,#0a2a6b,#020817);font-family:system-ui,sans-serif;color:var(--ink);padding:16px}
+h1{margin:0;font-size:15px;letter-spacing:.3em;font-weight:600;text-align:center}
+.win{position:relative;width:min(960px,100%);aspect-ratio:3/2;border:10px solid #0b1b44;border-radius:18px;box-shadow:0 0 0 2px #38bdf8,0 0 60px #0ea5e988;overflow:hidden;background:#020b2b;touch-action:none}
+.win img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#after{clip-path:inset(0 0 0 50%)}
+.tag{position:absolute;top:12px;padding:6px 12px;border-radius:99px;background:#02081799;backdrop-filter:blur(6px);font-size:12px;letter-spacing:.15em}
+.l{left:12px}.r{right:12px}
+#bar{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:linear-gradient(#e6fbff,#22d3ee);box-shadow:0 0 20px #22d3ee;cursor:ew-resize}
+#bar::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#ffffff33;backdrop-filter:blur(8px);border:2px solid #e6fbff;display:grid;place-items:center;font-size:20px}
+button{background:#0b1b44;color:var(--ink);border:1px solid #38bdf8;border-radius:8px;padding:7px 12px;cursor:pointer}
+small{opacity:.7}
+</style></head><body>
+<h1>DEC 02 · VIENNA · THE OLD AND THE NEW DANUBE</h1>
+<div class="win" id="win">
+ <img id="before" src="rem_gee.png" alt="floodplain REM">
+ <img id="after" src="rem_today.png" alt="today's river">
+ <div class="tag l">THE FLOODPLAIN IT ROAMED</div>
+ <div class="tag r">TODAY</div>
+ <div id="bar"></div>
+</div>
+<div><center><button id="play">⏸ auto-sweep</button></center> 
+<br><small>SARA AHARON | Data: Copernicus DEM GLO-30 (ESA), JRC Global Surface Water v1.4 (EC), ESA WorldCover 2021 | Processed via Google Earth Engine & Python</small></br></div>
+<script>
+const win=document.getElementById('win'),after=document.getElementById('after'),bar=document.getElementById('bar'),pb=document.getElementById('play');
+const b=document.getElementById('before');
+b.onload=()=>{win.style.aspectRatio=b.naturalWidth+'/'+b.naturalHeight};
+let p=.5,auto=true,t=0,drag=false;
+function set(v){p=Math.min(1,Math.max(0,v));after.style.clipPath=`inset(0 0 0 ${p*100}%)`;bar.style.left=p*100+'%'}
+function pos(e){const r=win.getBoundingClientRect();set((e.clientX-r.left)/r.width)}
+win.addEventListener('pointerdown',e=>{drag=true;auto=false;pb.textContent='▶ auto-sweep';pos(e)});
+addEventListener('pointermove',e=>{if(drag)pos(e)});
+addEventListener('pointerup',()=>drag=false);
+pb.onclick=()=>{auto=!auto;pb.textContent=auto?'⏸ auto-sweep':'▶ auto-sweep'};
+(function loop(){if(auto&&!drag){t+=.004;set(.5+.45*Math.sin(t))}requestAnimationFrame(loop)})();
+</script>
+</body></html>
