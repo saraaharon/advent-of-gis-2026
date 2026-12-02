@@ -33,7 +33,7 @@ Following `#30DayMapChallenge`, this 24-day series uses a synthwave visual palet
 
 | Date | Status | Topic & Notes | Core Stack | Script Folder |
 | :--- | :--- | :--- | :--- | :--- |
-| **DEC 01** | Open | Danube Delta SAR Backscatter & Shift (2016–2026) | `numpy`, `matplotlib`, `imageio-ffmpeg` | [`/dec01-danube-sar`](./dec01-danube-sar) |
+| **DEC 01** | Open | Danube Delta SAR Backscatter & Shift (2016–2026) | `numpy`, `matplotlib`, `imageio-ffmpeg` | [`/dec01-danube-sar`](./dec01) |
 | **DEC 02** | Open | Vienna Danube Change Swipe (REM vs. Modern Channel & Urban Footprint) | `earthengine-api`, `rasterio`, `scipy`, `numpy`, `matplotlib` | [`/dec02`](./dec02) |
 | **DEC 03** | Locked (`???`) | Mystery experiment — unseals Dec 03 | `python` | [`/dec03`](./dec03) |
 | **DEC 04** | Locked (`???`) | Mystery experiment — unseals Dec 04 | `python` | [`/dec04`](./dec04) |
