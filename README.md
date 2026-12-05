@@ -33,8 +33,8 @@ Following `#30DayMapChallenge`, this 24-day series uses a synthwave visual palet
 
 | Date | Status | Topic & Notes | Core Stack | Script Folder |
 | :--- | :--- | :--- | :--- | :--- |
-| **DEC 01** | Open | SAR Backscatter & Shift (2016–2026) | `numpy`, `matplotlib`, `imageio-ffmpeg` | [`/dec01`](./dec01) |
-| **DEC 02** | Open | Change Swipe (REM vs. Modern Channel & Urban Footprint) | `earthengine-api`, `rasterio`, `scipy`, `numpy`, `matplotlib` | [`/dec02`](./dec02) |
+| **DEC 01** | Open | SAR Backscatter & Shift | `numpy`, `matplotlib`, `imageio-ffmpeg` | [`/dec01`](./dec01) |
+| **DEC 02** | Open | Change Swipe | `earthengine-api`, `rasterio`, `scipy`, `numpy`, `matplotlib` | [`/dec02`](./dec02) |
 | **DEC 03** | Open | Spectral Signature Curve | `earthengine-api`, `requests`, `matplotlib`, `deck.gl` | [`/dec03`](./dec03) |
 | **DEC 04** | Open | Cadastral / Parcel Mesh| `geopandas`, `osmnx`, `shapely`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec04`](./dec04) |
 | **DEC 05** | Open | Origin-Destination Flow Arcs| `geopandas`, `pandas`, `pyproj`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec05`](./dec05) |
