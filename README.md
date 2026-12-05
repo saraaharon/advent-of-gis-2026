@@ -33,11 +33,11 @@ Following `#30DayMapChallenge`, this 24-day series uses a synthwave visual palet
 
 | Date | Status | Topic & Notes | Core Stack | Script Folder |
 | :--- | :--- | :--- | :--- | :--- |
-| **DEC 01** | Open | Danube Delta SAR Backscatter & Shift (2016–2026) | `numpy`, `matplotlib`, `imageio-ffmpeg` | [`/dec01-danube-sar`](./dec01) |
+| **DEC 01** | Open | Danube Delta SAR Backscatter & Shift (2016–2026) | `numpy`, `matplotlib`, `imageio-ffmpeg` | [`/dec01`](./dec01) |
 | **DEC 02** | Open | Vienna Danube Change Swipe (REM vs. Modern Channel & Urban Footprint) | `earthengine-api`, `rasterio`, `scipy`, `numpy`, `matplotlib` | [`/dec02`](./dec02) |
 | **DEC 03** | Open | Spectral Signature Curve: Danube (Vienna) vs. Vltava (Prague) & Land Covers | `earthengine-api`, `requests`, `matplotlib`, `deck.gl` | [`/dec03`](./dec03) |
 | **DEC 04** | Open | Cadastral / Parcel Mesh (Venice, Vltava morph & Barcarolle sway) | `geopandas`, `osmnx`, `shapely`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec04`](./dec04) |
-| **DEC 05** | Locked (`???`) | Mystery experiment — unseals Dec 05 | `python` | [`/dec05`](./dec05) |
+| **DEC 05** | Open | Origin-Destination Flow Arcs (Istanbul, Bosphorus routes & Turkish March pulse) | `geopandas`, `pandas`, `pyproj`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec05`](./dec05) |
 | **DEC 06** | Locked (`???`) | Mystery experiment — unseals Dec 06 | `python` | [`/dec06`](./dec06) |
 | **DEC 07** | Locked (`???`) | Mystery experiment — unseals Dec 07 | `python` | [`/dec07`](./dec07) |
 | **DEC 08** | Locked (`???`) | Mystery experiment — unseals Dec 08 | `python` | [`/dec08`](./dec08) |
