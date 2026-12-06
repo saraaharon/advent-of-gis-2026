@@ -38,7 +38,7 @@ Following `#30DayMapChallenge`, this 24-day series uses a synthwave visual palet
 | **DEC 03** | Open | Spectral Signature Curve | `earthengine-api`, `requests`, `matplotlib`, `deck.gl` | [`/dec03`](./dec03) |
 | **DEC 04** | Open | Cadastral / Parcel Mesh| `geopandas`, `osmnx`, `shapely`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec04`](./dec04) |
 | **DEC 05** | Open | Origin-Destination Flow Arcs| `geopandas`, `pandas`, `pyproj`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec05`](./dec05) |
-| **DEC 06** | Locked (`???`) | Mystery experiment — unseals Dec 06 | `python` | [`/dec06`](./dec06) |
+| **DEC 06** | Open | Topographic Contours | `rasterio`, `scipy`, `pyproj`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec06`](./dec06) |
 | **DEC 07** | Locked (`???`) | Mystery experiment — unseals Dec 07 | `python` | [`/dec07`](./dec07) |
 | **DEC 08** | Locked (`???`) | Mystery experiment — unseals Dec 08 | `python` | [`/dec08`](./dec08) |
 | **DEC 09** | Locked (`???`) | Mystery experiment — unseals Dec 09 | `python` | [`/dec09`](./dec09) |
