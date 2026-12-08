@@ -40,12 +40,12 @@ Following `#30DayMapChallenge`, this 24-day series uses a synthwave visual palet
 | **DEC 05** | Open | Origin-Destination Flow Arcs| `geopandas`, `pandas`, `pyproj`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec05`](./dec05) |
 | **DEC 06** | Open | Topographic Contours | `rasterio`, `scipy`, `pyproj`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec06`](./dec06) |
 | **DEC 07** | Open |  Bathymetry & Sonar Sweep | `numpy`, `scipy`, `matplotlib`, `xarray`, `rasterio`, `ffmpeg` | [`/dec07`](./dec07) |
-| **DEC 08** | Open | Kernel Density Hotspot | `python` | [`/dec08`](./dec08) |
-| **DEC 09** | Locked (`???`) | Mystery experiment — unseals Dec 09 | `python` | [`/dec09`](./dec09) |
-| **DEC 10** | Locked (`???`) | Mystery experiment — unseals Dec 10 | `python` | [`/dec10`](./dec10) |
-| **DEC 11** | Locked (`???`) | Mystery experiment — unseals Dec 11 | `python` | [`/dec11`](./dec11) |
-| **DEC 12** | Locked (`???`) | Mystery experiment — unseals Dec 12 | `python` | [`/dec12`](./dec12) |
-| **DEC 13** | Locked (`???`) | Mystery experiment — unseals Dec 13 | `python` | [`/dec13`](./dec13) |
+| **DEC 08** | Open | Kernel Density Hotspot | `numpy`, `scipy`, `matplotlib`, `contourpy`, `pandas`, `pyproj`, `geopandas`, `osmnx`, `ffmpeg` | [`/dec08`](./dec08) |
+| **DEC 09** | Open | Warped Map Graticule  | `numpy`, `scipy`, `matplotlib`, `rasterio`, `ffmpeg` | [`/dec09`](./dec09) |
+| **DEC 10** | Open | NDVI / Spectral Raster Ramp | `numpy`, `scipy`, `matplotlib`, `rasterio`, `ffmpeg` | [`/dec10`](./dec10) |
+| **DEC 11** | Open | Cumulative Fire Perimeter | `numpy`, `scipy`, `matplotlib`, `ffmpeg` | [`/dec11`](./dec11) |
+| **DEC 12** | Open | Satellite Orbit & Graticule Globe | `numpy`, `matplotlib`, `ffmpeg` | [`/dec12`](./dec12) |
+| **DEC 13** | Open | Wind / Aspect Rose | `numpy`, `matplotlib`, `ffmpeg` | [`/dec13`](./dec13) |
 | **DEC 14** | Locked (`???`) | Mystery experiment — unseals Dec 14 | `python` | [`/dec14`](./dec14) |
 | **DEC 15** | Locked (`???`) | Mystery experiment — unseals Dec 15 | `python` | [`/dec15`](./dec15) |
 | **DEC 16** | Locked (`???`) | Mystery experiment — unseals Dec 16 | `python` | [`/dec16`](./dec16) |
