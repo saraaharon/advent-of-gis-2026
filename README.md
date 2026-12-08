@@ -40,7 +40,7 @@ Following `#30DayMapChallenge`, this 24-day series uses a synthwave visual palet
 | **DEC 05** | Open | Origin-Destination Flow Arcs| `geopandas`, `pandas`, `pyproj`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec05`](./dec05) |
 | **DEC 06** | Open | Topographic Contours | `rasterio`, `scipy`, `pyproj`, `matplotlib`, `numpy`, `ffmpeg` | [`/dec06`](./dec06) |
 | **DEC 07** | Open |  Bathymetry & Sonar Sweep | `numpy`, `scipy`, `matplotlib`, `xarray`, `rasterio`, `ffmpeg` | [`/dec07`](./dec07) |
-| **DEC 08** | Locked (`???`) | Mystery experiment — unseals Dec 08 | `python` | [`/dec08`](./dec08) |
+| **DEC 08** | Open | Kernel Density Hotspot | `python` | [`/dec08`](./dec08) |
 | **DEC 09** | Locked (`???`) | Mystery experiment — unseals Dec 09 | `python` | [`/dec09`](./dec09) |
 | **DEC 10** | Locked (`???`) | Mystery experiment — unseals Dec 10 | `python` | [`/dec10`](./dec10) |
 | **DEC 11** | Locked (`???`) | Mystery experiment — unseals Dec 11 | `python` | [`/dec11`](./dec11) |
