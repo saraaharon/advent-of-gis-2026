@@ -46,7 +46,7 @@ Following `#30DayMapChallenge`, this 24-day series uses a synthwave visual palet
 | **DEC 11** | Open | Cumulative Fire Perimeter | `numpy`, `scipy`, `matplotlib`, `ffmpeg` | [`/dec11`](./dec11) |
 | **DEC 12** | Open | Satellite Orbit & Graticule Globe | `numpy`, `matplotlib`, `ffmpeg` | [`/dec12`](./dec12) |
 | **DEC 13** | Open | Wind / Aspect Rose | `numpy`, `matplotlib`, `ffmpeg` | [`/dec13`](./dec13) |
-| **DEC 14** | Locked (`???`) | Mystery experiment — unseals Dec 14 | `python` | [`/dec14`](./dec14) |
+| **DEC 14** | Open | Expanding Travel-Time Isochrones | `numpy`, `scipy`, `networkx`, `matplotlib`, `ffmpeg` | [`/dec14`](./dec14) |
 | **DEC 15** | Locked (`???`) | Mystery experiment — unseals Dec 15 | `python` | [`/dec15`](./dec15) |
 | **DEC 16** | Locked (`???`) | Mystery experiment — unseals Dec 16 | `python` | [`/dec16`](./dec16) |
 | **DEC 17** | Locked (`???`) | Mystery experiment — unseals Dec 17 | `python` | [`/dec17`](./dec17) |
