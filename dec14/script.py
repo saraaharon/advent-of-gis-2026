@@ -34,7 +34,7 @@ DWELL_S = 25                           # per station stop
 ACCESS_S = 120                         # street <-> platform (each way; transfer = 2x)
 SNAP_M = 6.0                           # join street vertices closer than this
 T_MAX = 60                             # minutes
-W, H, DPI = 1080, 1350, 100            # change to match Door 4 format
+W, H, DPI = 1080, 1080, 100            # square 1080x1080 (use 1080, 1350 for 4:5 portrait)
 FPS, SECONDS, HOLD = 30, 18, 2
 if os.environ.get("QUICK"):
     FPS, SECONDS, HOLD = 8, 2, 0
@@ -195,35 +195,65 @@ for k, st in station_nodes.items():
             sub_segs.append((k, [(pl_[0], pl_[1]), (lon, lat)],
                              max(t_all[sid], t_all[f"S{k}{i-1}"]) / 60))
 
-# ---------------- figure ----------------
+# ---------------- figure (all text laid out in pixels) ----------------
 fig = plt.figure(figsize=(W / DPI, H / DPI), dpi=DPI, facecolor=BG)
-axr = [0.03, 0.10, 0.94, 0.70]
-ax = fig.add_axes(axr)
+MX, MTOP, MBOT = 30, 195, 165                    # map margins in px
+AXW, AXH = W - 2 * MX, H - MTOP - MBOT
+ax = fig.add_axes([MX / W, MBOT / H, AXW / W, AXH / H])
 ax.set_facecolor(BG)
 ax.axis("off")
-hy = 0.080
-hx = hy * (axr[2] * W) / (axr[3] * H) / math.cos(math.radians(LAT0))
-ax.set_xlim(LON0 - hx, LON0 + hx)
-ax.set_ylim(LAT0 - hy, LAT0 + hy)
 
 lc = LineCollection(segs_v, linewidths=0.6)
 ax.add_collection(lc)
-sub_lc = LineCollection([s[1] for s in sub_segs], linewidths=3.2, zorder=4)
+sub_lc = LineCollection([s_[1] for s_ in sub_segs], linewidths=3.2, zorder=4)
 ax.add_collection(sub_lc)
-st_sc = ax.scatter([p[1] for p in st_pts], [p[2] for p in st_pts], s=14, zorder=5)
+st_sc = ax.scatter([p_[1] for p_ in st_pts], [p_[2] for p_ in st_pts], s=14, zorder=5)
 ax.scatter([LON0], [LAT0], s=60, c="white", zorder=6)
 halo = ax.scatter([LON0], [LAT0], s=60, facecolors="none", edgecolors="white", lw=1.2, zorder=6)
 
-fig.text(0.06, 0.93, "Buenos Aires", color=TXT, fontsize=26, fontweight="bold")
-fig.text(0.06, 0.895, "Subte + walk: how far from Plaza de Mayo?", color="#ff2e97", fontsize=14)
-clock = fig.text(0.94, 0.855, "", color=TXT, fontsize=30, fontweight="bold", ha="right")
-stat = fig.text(0.06, 0.855, "", color="#00f0ff", fontsize=11, va="center")
-fig.text(0.06, 0.065, "Line A still runs 1913 wooden cars, older than La Cumparsita (1916).",
-         color=MUTED, fontsize=9)
-fig.text(0.06, 0.04, f"#AdventOfGIS | Door 14: Expanding Travel-Time Isochrones | {AUTHOR}",
-         color=MUTED, fontsize=8)
-fig.text(0.06, 0.022, "Data: Buenos Aires Ciudad open data (callejero, subte) | walk 4.8 km/h, subte 32 km/h + 2 min station access",
-         color=MUTED, fontsize=7)
+# centre the view on what is actually reached (not on the origin)
+allx = np.concatenate([g[:, 0] for g in segs_v])
+ally = np.concatenate([g[:, 1] for g in segs_v])
+x0, x1 = np.percentile(allx, [0.3, 99.7])
+y0, y1 = np.percentile(ally, [0.3, 99.7])
+scale = max((x1 - x0) * KX / AXW, (y1 - y0) * KY / AXH) * 1.04     # m per px
+cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+ax.set_xlim(cx - scale * AXW / 2 / KX, cx + scale * AXW / 2 / KX)
+ax.set_ylim(cy - scale * AXH / 2 / KY, cy + scale * AXH / 2 / KY)
+
+# overlay axes in pixel coordinates (y points down)
+ov = fig.add_axes([0, 0, 1, 1])
+ov.axis("off")
+ov.patch.set_alpha(0)
+ov.text(60, 38, "Buenos Aires", color=TXT, fontsize=26, fontweight="bold", va="top")
+ov.text(60, 90, "Subte + walk: how far from Plaza de Mayo?", color="#ff2e97", fontsize=14, va="top")
+clock = ov.text(W - 60, 100, "", color=TXT, fontsize=30, fontweight="bold", ha="right", va="center")
+stat = ov.text(60, 135, "", color="#00f0ff", fontsize=12, va="top", linespacing=1.3)
+
+# legend strip: subte line colours + walking-time ramp
+LY = H - 138
+ov.text(60, LY, "Subte", color=MUTED, fontsize=10, va="center")
+lx = 125
+for k in sorted(station_nodes):
+    ov.plot([lx, lx + 28], [LY, LY], color=LINE_COL.get(k, "white"), lw=4, solid_capstyle="round")
+    ov.text(lx + 36, LY, k, color=TXT, fontsize=11, fontweight="bold", va="center")
+    lx += 66
+bx0 = max(lx + 40, 560)
+ov.text(bx0, LY, "Walking", color=MUTED, fontsize=10, va="center")
+gx0, gx1 = bx0 + 95, bx0 + 295
+ov.imshow(np.linspace(0, 1, 256)[None, :], cmap=CMAP, extent=(gx0, gx1, LY + 6, LY - 6), aspect="auto")
+ov.text(gx0 - 8, LY, "0", color=MUTED, fontsize=10, va="center", ha="right")
+ov.text(gx1 + 8, LY, f"{T_MAX} min", color=MUTED, fontsize=10, va="center", ha="left")
+ov.set_xlim(0, W)
+ov.set_ylim(H, 0)
+
+# credits: tight, larger
+ov.text(60, H - 100, "Line A still runs 1913 wooden cars, older than La Cumparsita (1916).",
+        color=MUTED, fontsize=11, va="top")
+ov.text(60, H - 78, f"#AdventOfGIS | Door 14: Expanding Travel-Time Isochrones | {AUTHOR}",
+        color=MUTED, fontsize=10, va="top")
+ov.text(60, H - 58, "Data: Buenos Aires Ciudad open data (callejero, subte) | walk 4.8 km/h, subte 32 km/h + 2 min station access",
+        color=MUTED, fontsize=9, va="top")
 
 sub_t = np.array([s[2] for s in sub_segs])
 sub_c = np.array([to_rgba(LINE_COL.get(s[0], "#ffffff")) for s in sub_segs])
