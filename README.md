@@ -48,15 +48,15 @@ Following `#30DayMapChallenge`, this 24-day series uses a synthwave visual palet
 | **DEC 13** | Open | Wind / Aspect Rose | `numpy`, `matplotlib`, `ffmpeg` | [`/dec13`](./dec13) |
 | **DEC 14** | Open | Expanding Travel-Time Isochrones | `numpy`, `scipy`, `networkx`, `matplotlib`, `ffmpeg` | [`/dec14`](./dec14) |
 | **DEC 15** | Open | LiDAR Scanline Transect | `numpy`, `scipy`, `matplotlib`, `laspy`, `ffmpeg` | [`/dec15`](./dec15) |
-| **DEC 16** | Locked (`???`) | Mystery experiment — unseals Dec 16 | `python` | [`/dec16`](./dec16) |
-| **DEC 17** | Locked (`???`) | Mystery experiment — unseals Dec 17 | `python` | [`/dec17`](./dec17) |
-| **DEC 18** | Locked (`???`) | Mystery experiment — unseals Dec 18 | `python` | [`/dec18`](./dec18) |
-| **DEC 19** | Locked (`???`) | Mystery experiment — unseals Dec 19 | `python` | [`/dec19`](./dec19) |
-| **DEC 20** | Locked (`???`) | Mystery experiment — unseals Dec 20 | `python` | [`/dec20`](./dec20) |
-| **DEC 21** | Locked (`???`) | Mystery experiment — unseals Dec 21 | `python` | [`/dec21`](./dec21) |
-| **DEC 22** | Locked (`???`) | Mystery experiment — unseals Dec 22 | `python` | [`/dec22`](./dec22) |
-| **DEC 23** | Locked (`???`) | Mystery experiment — unseals Dec 23 | `python` | [`/dec23`](./dec23) |
-| **DEC 24** | Locked (`???`) | Mystery experiment — unseals Dec 24 | `python` | [`/dec24`](./dec24) |
+| **DEC 16** | Open | Voronoi Tessellation (Giant's Causeway) | `numpy`, `scipy`, `matplotlib`, `ffmpeg` | [`/dec16`](./dec16) |
+| **DEC 17** | Open | Dendritic Drainage Network (Ganges–Brahmaputra) | `numpy`, `scipy`, `matplotlib`, `ffmpeg` | [`/dec17`](./dec17) |
+| **DEC 18** | Open | Satellite Ground-Track Swath (Baikonur Steppe) | `numpy`, `matplotlib`, `ffmpeg` | [`/dec18`](./dec18) |
+| **DEC 19** | Open | Elevation Transect Profile (Denali, Alaska) | `numpy`, `matplotlib`, `ffmpeg` | [`/dec19`](./dec19) |
+| **DEC 20** | Open | Seasonal Phenology Bars (Kyoto Cherry Blossoms) | `numpy`, `matplotlib`, `ffmpeg` | [`/dec20`](./dec20) |
+| **DEC 21** | Open | Spatial Scatter & Trendline (Mauna Loa CO2) | `numpy`, `matplotlib`, `ffmpeg` | [`/dec21`](./dec21) |
+| **DEC 22** | Open | Location Pin & Ground Ripples (San Francisco 1906) | `numpy`, `matplotlib`, `ffmpeg` | [`/dec22`](./dec22) |
+| **DEC 23** | Open | Compass Rose & Swinging Needle (Magnetic North Pole) | `numpy`, `matplotlib`, `ffmpeg` | [`/dec23`](./dec23) |
+| **DEC 24** | Open | Santa Tracker Route & Waypoints (23 Stops -> Focșani) | `numpy`, `matplotlib`, `ffmpeg` | [`/dec24`](./dec24) |
 
 ---
 
